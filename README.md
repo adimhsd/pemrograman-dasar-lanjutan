@@ -47,6 +47,7 @@ pemrograman-dasar-lanjutan/
 ├── asset/               # Aset gambar dokumentasi
 ├── .gitignore
 ├── requirements.txt
+├── TUTORIAL.md          # Panduan lengkap menjalankan script di VS Code
 └── README.md
 ```
 
@@ -143,6 +144,8 @@ pemrograman-dasar-lanjutan/
 - Tugas: `Tugas.py` dan `TUGAS2.py` — sistem perpustakaan (`Book` & `Library`) dengan validasi ISBN-13 menggunakan `@staticmethod` dan pengelolaan koleksi buku menggunakan `@classmethod` (versi interaktif berbasis menu pada `TUGAS2.py`).
 
 ## Prasyarat & Cara Menjalankan
+
+Panduan lengkap langkah demi langkah (pemilihan interpreter VS Code, rekomendasi ekstensi, tombol Run, penanganan nama file bertanda `()`, dan troubleshooting) tersedia di **[TUTORIAL.md](./TUTORIAL.md)**.
 
 ### Prasyarat
 - **Python 3.12+** (telah diuji pada **Python 3.14.4**).
