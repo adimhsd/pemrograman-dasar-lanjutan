@@ -9,10 +9,12 @@ class Book:
         return len(isbn) == 13 and isbn.isdigit()
 
 class Library:
+    name = "Default Library"
     books = []
 
     def __init__(self, name):
         self.name = name
+        type(self).name = name
 
     @classmethod
     def add_book(cls, book):

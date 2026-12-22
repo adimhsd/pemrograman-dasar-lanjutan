@@ -10,10 +10,12 @@ class Book:
 
 
 class Library:
+    name = "Default Library"
     books = []
 
     def __init__(self, name):
         self.name = name
+        type(self).name = name
 
     @classmethod
     def add_book(cls, book):

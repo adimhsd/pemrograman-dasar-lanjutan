@@ -1,5 +1,7 @@
-#membuka file latihan.txt dengan mode read 
-path_data = "C:\Python38\PythonLanjutan\Modul3_AdiMhsd\Latihan1.txt"
+from pathlib import Path
 
-#mencetak isi latihan.txt 
-print(data.read())
+# membuka file Latihan1.txt dengan mode read
+path_data = Path(__file__).parent / "Latihan1.txt"
+with open(path_data, "r", encoding="utf-8") as data:
+    # mencetak isi Latihan1.txt
+    print(data.read())

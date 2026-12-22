@@ -40,6 +40,8 @@ pemrograman-dasar-lanjutan/
 ├── Modul12_AdiMhsd/     # Multiple inheritance, multi-level inheritance, dan MRO
 ├── Modul13_AdiMhsd/     # Static variable vs instance variable
 ├── Modul14_AdiMhsd/     # @classmethod dan @staticmethod
+├── .gitignore
+├── requirements.txt
 └── README.md
 ```
 
@@ -138,34 +140,38 @@ pemrograman-dasar-lanjutan/
 ## Prasyarat & Cara Menjalankan
 
 ### Prasyarat
-- **Python 3.x** (disarankan Python 3.8 atau lebih baru).
-- Paket eksternal **`requests`** (khusus untuk `InstalPaketPIP.py` dan `TestRequest.py` pada `Modul4_AdiMhsd`):
-  ```bash
-  pip install requests
-  ```
+- **Python 3.12+** (telah diuji pada **Python 3.14.4**).
+- Paket eksternal **`requests`** (khusus untuk `InstalPaketPIP.py` dan `TestRequest.py` pada `Modul4_AdiMhsd`), tercantum pada [requirements.txt](./requirements.txt).
+
+### Membuat & Mengaktifkan Virtual Environment (`.vnv`)
+```powershell
+python -m venv .vnv
+.\.vnv\Scripts\Activate.ps1
+pip install -r requirements.txt
+```
 
 ### Menjalankan Program
-Disarankan masuk ke direktori modul terlebih dahulu agar impor lokal dan *relative path* file teks berjalan dengan benar:
+Disarankan masuk ke direktori modul terlebih dahulu agar impor lokal (seperti `matematika` dan `my_package`) berjalan dengan benar:
 
-```bash
+```powershell
 cd Modul14_AdiMhsd
-python TUGAS2.py
+..\.vnv\Scripts\python.exe TUGAS2.py
 ```
 
 Contoh lain:
 
-```bash
+```powershell
 cd Modul4_AdiMhsd
-python main.py
+..\.vnv\Scripts\python.exe main.py
 ```
 
-```bash
+```powershell
 cd Modul10_AdiMhsd
-python Tugas_MagicMethod.py
+..\.vnv\Scripts\python.exe Tugas_MagicMethod.py
 ```
 
 ## Catatan Penting
 
-- **Path absolut pada Modul 3**: Beberapa skrip di `Modul3_AdiMhsd` (misalnya `BacaFile.py`, `BacaFile3.py`, `TulisFile.py`, `AppendFile.py`, `LoopFile.py`, dan `RenameFile.py`) masih menggunakan path absolut `C:\Python38\PythonLanjutan\Modul3_AdiMhsd\...`. Sesuaikan path tersebut (atau ubah ke path relatif) jika dijalankan di direktori yang berbeda.
-- **Virtual environment & cache**: Folder `env/` dan `__pycache__/` dikecualikan dari repositori melalui `.gitignore`. Jika diperlukan untuk menjalankan `Modul4_AdiMhsd`, buat *virtual environment* sendiri dengan `python -m venv env` lalu pasang dependensi `pip install requests`.
-- **Skrip ilustrasi konsep & bug kecil**: Beberapa berkas sengaja dibuat untuk mengilustrasikan perilaku/batasan Python atau masih memiliki detail latihan yang perlu diperhatikan saat dijalankan (misalnya `Modul7_AdiMhsd/OverloadingTidakDidukungPython.py`, `Modul11_AdiMhsd/DestruktorSkalaLingkup.py`, `Modul3_AdiMhsd/HapusFile.py`, `Modul3_AdiMhsd/BacaFile3.py`, dan `Modul5_AdiMhsd/CastingPloat().py`).
+- **Path portabel pada Modul 3**: Seluruh skrip di `Modul3_AdiMhsd` (serta `StudiKasus.py` dan `TugasDestruktor.py` pada `Modul11_AdiMhsd`) sudah menggunakan `pathlib.Path(__file__).parent` dengan `encoding="utf-8"` sehingga dapat dijalankan dari direktori mana saja tanpa bergantung pada path absolut.
+- **Virtual environment & cache**: Folder `.vnv/`, `env/`, dan `__pycache__/` dikecualikan dari repositori melalui [.gitignore](./.gitignore). Gunakan folder `.vnv` di root workspace dan instal dependensi dari [requirements.txt](./requirements.txt).
+- **Kompatibilitas Python 3.12+ & perbaikan bug**: Seluruh kode telah diperiksa dan diperbaiki agar berjalan bersih pada Python 3.12+ (tanpa `SyntaxWarning` maupun error runtime), termasuk perbaikan pada `Modul3_AdiMhsd/HapusFile.py`, `Modul3_AdiMhsd/BacaFile3.py`, `Modul3_AdiMhsd/RenameFile.py`, `Modul4_AdiMhsd/InstalPaketPIP.py`, `Modul4_AdiMhsd/TestRequest.py`, `Modul5_AdiMhsd/CastingPloat().py`, `Modul7_AdiMhsd/OverloadingTidakDidukungPython.py`, `Modul11_AdiMhsd/DestruktorSkalaLingkup.py`, `Modul11_AdiMhsd/DestruktorSkalaLingkup2.py`, `Modul14_AdiMhsd/Tugas.py`, dan `Modul14_AdiMhsd/TUGAS2.py`.
