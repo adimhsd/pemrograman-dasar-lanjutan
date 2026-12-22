@@ -1,5 +1,9 @@
 # Praktikum Pemrograman Dasar Lanjutan (Python)
 
+<p align="center">
+  <img src="./asset/cover-modul-praktikum.jpg" alt="Cover Modul Praktikum Pemrograman Dasar Lanjutan" width="420" />
+</p>
+
 Repositori ini berisi kumpulan kode program materi, latihan, studi kasus, dan tugas praktikum **Pemrograman Dasar Lanjutan** menggunakan bahasa pemrograman **Python**, yang disusun secara bertahap mulai dari **Modul 1** hingga **Modul 14** (oleh **Adi Muhamad / `AdiMhsd`**).
 
 ## Ringkasan Modul
@@ -40,6 +44,7 @@ pemrograman-dasar-lanjutan/
 ├── Modul12_AdiMhsd/     # Multiple inheritance, multi-level inheritance, dan MRO
 ├── Modul13_AdiMhsd/     # Static variable vs instance variable
 ├── Modul14_AdiMhsd/     # @classmethod dan @staticmethod
+├── asset/               # Aset gambar dokumentasi
 ├── .gitignore
 ├── requirements.txt
 └── README.md
@@ -169,9 +174,3 @@ cd Modul4_AdiMhsd
 cd Modul10_AdiMhsd
 ..\.vnv\Scripts\python.exe Tugas_MagicMethod.py
 ```
-
-## Catatan Penting
-
-- **Path portabel pada Modul 3**: Seluruh skrip di `Modul3_AdiMhsd` (serta `StudiKasus.py` dan `TugasDestruktor.py` pada `Modul11_AdiMhsd`) sudah menggunakan `pathlib.Path(__file__).parent` dengan `encoding="utf-8"` sehingga dapat dijalankan dari direktori mana saja tanpa bergantung pada path absolut.
-- **Virtual environment & cache**: Folder `.vnv/`, `env/`, dan `__pycache__/` dikecualikan dari repositori melalui [.gitignore](./.gitignore). Gunakan folder `.vnv` di root workspace dan instal dependensi dari [requirements.txt](./requirements.txt).
-- **Kompatibilitas Python 3.12+ & perbaikan bug**: Seluruh kode telah diperiksa dan diperbaiki agar berjalan bersih pada Python 3.12+ (tanpa `SyntaxWarning` maupun error runtime), termasuk perbaikan pada `Modul3_AdiMhsd/HapusFile.py`, `Modul3_AdiMhsd/BacaFile3.py`, `Modul3_AdiMhsd/RenameFile.py`, `Modul4_AdiMhsd/InstalPaketPIP.py`, `Modul4_AdiMhsd/TestRequest.py`, `Modul5_AdiMhsd/CastingPloat().py`, `Modul7_AdiMhsd/OverloadingTidakDidukungPython.py`, `Modul11_AdiMhsd/DestruktorSkalaLingkup.py`, `Modul11_AdiMhsd/DestruktorSkalaLingkup2.py`, `Modul14_AdiMhsd/Tugas.py`, dan `Modul14_AdiMhsd/TUGAS2.py`.
